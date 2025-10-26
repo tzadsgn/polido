@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Enigma — Entrada</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="card" role="dialog" aria-labelledby="title" aria-describedby="desc">
+      <h1 id="title" class="logo">ENIGMA</h1>
+      <p id="desc" class="subtitle">Digite a senha para avançar — pense com calma.</p>
+
+      <label class="field">
+        <input id="senha" class="input" type="password" inputmode="text" autocomplete="off" placeholder="••••••••" aria-label="Campo de senha" />
+        <button id="toggle" class="toggle" aria-label="Mostrar senha">👁️</button>
+      </label>
+
+      <div class="actions">
+        <button id="enterBtn" class="btn">Entrar</button>
+      </div>
+
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <small class="hint">Dica: a senha padrão de teste é algo curto e relacionado ao objetivo do site.</small>
+    </div>
+
+    <footer class="credit">Feito com • <span>Enigma Lab</span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
